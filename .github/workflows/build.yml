@@ -1,0 +1,23 @@
+name: Build Plugin
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build HopperChinese plugin
+        run: |
+          chmod +x Scripts/build_plugin.sh
+          ./Scripts/build_plugin.sh
+      - name: Upload plugin artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HopperChinese.hopperTool
+          path: Build/HopperChinese.hopperTool

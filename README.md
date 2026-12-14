@@ -14,17 +14,12 @@ Supports Hopper 6.x (SDK ABI 6) on macOS arm64. Other versions/architectures req
 
 ## Install
 
-Build the plugin, then copy the bundle into Hopper's Tool Plugins directory:
+1. Download `HopperChinese.hopperTool.zip` from the [latest release](https://github.com/OopsUnix/HopperChinese/releases/latest) and double-click the ZIP to extract `HopperChinese.hopperTool`.
+2. Quit Hopper if it is open.
+3. In Finder, press **Command–Shift–G**, enter `~/Library/Application Support/Hopper/PlugIns/v4/`, and press **Return**. Open the `Tools` folder, or create it if it is missing. If Finder cannot open the `v4` folder, go to `~/Library/Application Support/Hopper/` and create the missing folders in order (`PlugIns`, `v4`, then `Tools`).
+4. Copy the extracted `HopperChinese.hopperTool` into `Tools`, then open Hopper. The plugin loads automatically at launch.
 
-```sh
-./Scripts/build_plugin.sh
-cp -R Build/HopperChinese.hopperTool \
-  "$HOME/Library/Application Support/Hopper/PlugIns/v4/Tools/"
-```
-
-Restart Hopper. The plugin is loaded automatically at launch.
-
-## Build Manually
+## Build from Source (Developers)
 
 Requires Xcode Command Line Tools (clang++).
 

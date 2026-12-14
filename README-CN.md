@@ -14,17 +14,12 @@ Hopper Disassembler 简体中文插件。以官方 Hopper Tool Plugin 形式运�
 
 ## 安装
 
-编译插件后，将 bundle 复制到 Hopper 的 Tool Plugins 目录：
+1. 在[最新发布页](https://github.com/OopsUnix/HopperChinese/releases/latest)下载 `HopperChinese.hopperTool.zip`，双击 ZIP 解压得到 `HopperChinese.hopperTool`。
+2. 如果 Hopper 已打开，先退出。
+3. 在 Finder（访达）中按 **⌘⇧G**，输入 `~/Library/Application Support/Hopper/PlugIns/v4/` 并按回车。打开 `Tools` 文件夹，如果没有就新建一个。如果无法打开 `v4` 文件夹，先前往 `~/Library/Application Support/Hopper/`，再按 `PlugIns`、`v4`、`Tools` 的顺序补建缺少的文件夹。
+4. 将解压后的 `HopperChinese.hopperTool` 复制到 `Tools`，然后打开 Hopper。插件会在启动时自动加载。
 
-```sh
-./Scripts/build_plugin.sh
-cp -R Build/HopperChinese.hopperTool \
-  "$HOME/Library/Application Support/Hopper/PlugIns/v4/Tools/"
-```
-
-重启 Hopper，插件会在启动时自动加载。
-
-## 手动构建
+## 从源码构建（开发者）
 
 需要 Xcode Command Line Tools（clang++）。
 
